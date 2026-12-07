@@ -44,3 +44,6 @@ testem.log
 # System Files
 .DS_Store
 Thumbs.db
+
+# Credenciales de la API de Spotify
+src/assets/Keys de Spotify.txt
